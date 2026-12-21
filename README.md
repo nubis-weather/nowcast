@@ -12,7 +12,6 @@ version.
 
 This repository was generated from
 [nubis-weather/service-template](https://github.com/nubis-weather/service-template).
-The default `uiMessage` in `main.go` matches this repository's description.
 
 ## Publish
 
